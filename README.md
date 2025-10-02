@@ -16,9 +16,7 @@
   <a href="https://github.com/GuilhermeOliveira0" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub"/>
   </a>
-  <a href="https://api.whatsapp.com/send?phone=5517996242178" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25D366" alt="WhatsApp"/>
-  </a>
+
 </p>
 
 <!-- Contador de visitas -->
@@ -108,26 +106,12 @@ Aqui estão alguns projetos nos quais contribuo:
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/GuilhermeOliveira0">
+      <a href="https://github.com/felipebianchini2006/GranjaTech">
         <img src="https://img.shields.io/badge/🌾-GranjaTech-28a745?style=for-the-badge&logo=leaflet&logoColor=white" alt="GranjaTech"/>
       </a>
       <br/>
       <br/>
       <sub><b>Projeto colaborativo levando tecnologia para o agronegócio</b></sub>
-      <br/>
-      <br/>
-      <img src="https://img.shields.io/badge/Status-Em%20Andamento-FFA500?style=flat-square&logo=statuspage&logoColor=white" alt="Status"/>
-      <img src="https://img.shields.io/badge/Tipo-Contribuição-6f42c1?style=flat-square&logo=github&logoColor=white" alt="Contribution"/>
-      <br/>
-      <img src="https://img.shields.io/badge/Multi--tecnologia-0288d1?style=flat-square&logo=stackshare&logoColor=white" alt="Tech"/>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Fatec-ADS-AMS2025">
-        <img src="https://img.shields.io/badge/🏛️-Civitas-0078d4?style=for-the-badge&logo=building&logoColor=white" alt="Civitas"/>
-      </a>
-      <br/>
-      <br/>
-      <sub><b>Sistema moderno de gestão de imóveis</b></sub>
       <br/>
       <br/>
       <img src="https://img.shields.io/badge/Status-Em%20Andamento-FFA500?style=flat-square&logo=statuspage&logoColor=white" alt="Status"/>
@@ -194,12 +178,6 @@ Aqui estão alguns projetos nos quais contribuo:
       <a href="https://github.com/GuilhermeOliveira0" target="_blank">
         <img src="https://img.icons8.com/fluency/96/000000/github.png" width="64"/>
         <br/><b>GitHub</b>
-      </a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://api.whatsapp.com/send?phone=5517996242178" target="_blank">
-        <img src="https://img.icons8.com/fluency/96/000000/whatsapp.png" width="64"/>
-        <br/><b>WhatsApp</b>
       </a>
     </td>
     <td align="center" width="25%">
